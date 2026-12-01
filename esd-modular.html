@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quatune — ESD Modular docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0d0e0d}
+a{color:#d4ae5a;text-decoration:none}a:hover{color:#f0cf7f}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #0d0e0d; color: #e9e6df; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+
+<header style="border-bottom: 1px solid #262824">
+<nav style="max-width: 1280px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; color: #e9e6df">
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#d4ae5a" stroke-width="2" aria-hidden="true"><circle cx="14" cy="14" r="5"></circle><path d="M14 2v5M14 21v5M2 14h5M21 14h5M5.5 5.5l3.5 3.5M19 19l3.5 3.5M5.5 22.5L9 19M19 9l3.5-3.5"></path></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.02em">GEAR AXIS LAB</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8d8a82">/ esd / docs</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="esd-modular.html" style="color: #d4ae5a">ESD Modular</a>
+<a href="index.html#projects" style="color: #e9e6df">Projects</a>
+<a href="index.html#music" style="color: #e9e6df">Music</a>
+<a href="index.html#about" style="color: #e9e6df">About</a>
+</div>
+</nav>
+</header>
+
+<div style="max-width: 1280px; margin: 0 auto; padding: 40px 32px 80px; display: flex; flex-wrap: wrap; gap: 48px">
+
+<aside style="flex: 1 1 220px; max-width: 260px; min-width: 0">
+<label for="docsearch" style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #8d8a82; margin-bottom: 8px">SEARCH DOCS</label>
+<input id="docsearch" type="search" placeholder="e.g. calibration" style="width: 100%; box-sizing: border-box; min-height: 44px; padding: 0 12px; background: #161815; border: 1px solid #2f312c; border-radius: 4px; color: #e9e6df; font: inherit; font-size: 14px; margin-bottom: 28px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #8d8a82; margin-bottom: 10px">MODULES</div>
+<div style="display: flex; flex-direction: column; gap: 2px; margin-bottom: 28px">
+<a href="#" style="padding: 10px 12px; border-radius: 4px; background: #1d1a12; color: #f2c46d; font-weight: 600; border-left: 0">Quatune</a>
+<a href="#" style="padding: 10px 12px; border-radius: 4px; color: #c9c5bc">Buffered Mult</a>
+<a href="#" style="padding: 10px 12px; border-radius: 4px; color: #c9c5bc">Clock Divider</a>
+<a href="#" style="padding: 10px 12px; border-radius: 4px; color: #c9c5bc">Pico Dev Kit</a>
+</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #8d8a82; margin-bottom: 10px">ON THIS PAGE</div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">
+<a href="#specs" style="color: #a9a59c">Specifications</a>
+<a href="#panel" style="color: #a9a59c">Panel overview</a>
+<a href="#start" style="color: #a9a59c">Quick start</a>
+<a href="#calibration" style="color: #a9a59c">Calibration</a>
+<a href="#firmware" style="color: #a9a59c">Firmware</a>
+<a href="#downloads" style="color: #a9a59c">Downloads</a>
+</div>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0; max-width: 860px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #d4ae5a">ESD MODULAR · QUANTIZER</p>
+<h1 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.05; letter-spacing: -0.02em">Quatune</h1>
+<p style="margin: 0 0 28px; font-size: 19px; color: #b5b1a8; max-width: 640px">Dual-channel quantizer and self-tuner with OLED display.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 48px">
+<a href="https://www.tindie.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #d4ae5a; color: #121310; font-weight: 600; border-radius: 4px">Buy on Tindie ↗</a>
+<a href="#downloads" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #3a3c37; color: #e9e6df; font-weight: 600; border-radius: 4px">Manual (PDF)</a>
+<span style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8d8a82">FW [VERSION] · Rev [PCB REV]</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 32px; margin-bottom: 56px">
+<div id="panel" style="flex: 0 0 200px; height: 520px; background: #0a0b0a; border: 1px solid #2a2c27; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #6c6962; font-family: 'JetBrains Mono', monospace; font-size: 12px; text-align: center; padding: 12px; box-sizing: border-box">[PANEL<br>RENDER]</div>
+<div id="specs" style="flex: 1 1 320px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Specifications</h2>
+<table style="width: 100%; border-collapse: collapse; font-size: 15px">
+<tbody>
+
+<tr style="border-bottom: 1px solid #262824"><th scope="row" style="text-align: left; padding: 12px 0; font-weight: 500; color: #a9a59c; width: 45%">Width</th><td style="padding: 12px 0; font-family: 'JetBrains Mono', monospace; font-size: 14px">[HP]</td></tr>
+
+<tr style="border-bottom: 1px solid #262824"><th scope="row" style="text-align: left; padding: 12px 0; font-weight: 500; color: #a9a59c; width: 45%">Depth</th><td style="padding: 12px 0; font-family: 'JetBrains Mono', monospace; font-size: 14px">[mm]</td></tr>
+
+<tr style="border-bottom: 1px solid #262824"><th scope="row" style="text-align: left; padding: 12px 0; font-weight: 500; color: #a9a59c; width: 45%">Power +12V / −12V</th><td style="padding: 12px 0; font-family: 'JetBrains Mono', monospace; font-size: 14px">[mA] / [mA]</td></tr>
+
+<tr style="border-bottom: 1px solid #262824"><th scope="row" style="text-align: left; padding: 12px 0; font-weight: 500; color: #a9a59c; width: 45%">Channels</th><td style="padding: 12px 0; font-family: 'JetBrains Mono', monospace; font-size: 14px">2</td></tr>
+
+<tr style="border-bottom: 1px solid #262824"><th scope="row" style="text-align: left; padding: 12px 0; font-weight: 500; color: #a9a59c; width: 45%">Input range</th><td style="padding: 12px 0; font-family: 'JetBrains Mono', monospace; font-size: 14px">[V]</td></tr>
+
+<tr style="border-bottom: 1px solid #262824"><th scope="row" style="text-align: left; padding: 12px 0; font-weight: 500; color: #a9a59c; width: 45%">Output range</th><td style="padding: 12px 0; font-family: 'JetBrains Mono', monospace; font-size: 14px">[V]</td></tr>
+
+<tr style="border-bottom: 1px solid #262824"><th scope="row" style="text-align: left; padding: 12px 0; font-weight: 500; color: #a9a59c; width: 45%">Display</th><td style="padding: 12px 0; font-family: 'JetBrains Mono', monospace; font-size: 14px">OLED</td></tr>
+
+</tbody>
+</table>
+<h3 style="margin: 32px 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 20px">Panel controls</h3>
+<div style="display: flex; flex-direction: column; gap: 8px">
+
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; background: #1d1a12; color: #f2c46d; font-family: 'JetBrains Mono', monospace; font-size: 12px; display: inline-flex; align-items: center; justify-content: center">1</span><span><strong style="font-weight: 600">Display</strong> <span style="color: #a9a59c">— Active scale, note and tuning status.</span></span></div>
+
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; background: #1d1a12; color: #f2c46d; font-family: 'JetBrains Mono', monospace; font-size: 12px; display: inline-flex; align-items: center; justify-content: center">2</span><span><strong style="font-weight: 600">Encoder</strong> <span style="color: #a9a59c">— [Function]</span></span></div>
+
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; background: #1d1a12; color: #f2c46d; font-family: 'JetBrains Mono', monospace; font-size: 12px; display: inline-flex; align-items: center; justify-content: center">3</span><span><strong style="font-weight: 600">IN 1 / IN 2</strong> <span style="color: #a9a59c">— CV inputs to quantize.</span></span></div>
+
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; background: #1d1a12; color: #f2c46d; font-family: 'JetBrains Mono', monospace; font-size: 12px; display: inline-flex; align-items: center; justify-content: center">4</span><span><strong style="font-weight: 600">OUT 1 / OUT 2</strong> <span style="color: #a9a59c">— Quantized CV outputs.</span></span></div>
+
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; background: #1d1a12; color: #f2c46d; font-family: 'JetBrains Mono', monospace; font-size: 12px; display: inline-flex; align-items: center; justify-content: center">5</span><span><strong style="font-weight: 600">[CONTROL]</strong> <span style="color: #a9a59c">— [Function]</span></span></div>
+
+</div>
+</div>
+</div>
+
+<section id="start" style="margin-bottom: 48px">
+<h2 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Quick start</h2>
+<ol style="margin: 0; padding-left: 22px; color: #c9c5bc; display: flex; flex-direction: column; gap: 8px">
+<li>Connect the power cable with the red stripe at −12V. [CONFIRM CONNECTOR ORIENTATION]</li>
+<li>Patch a CV source into IN 1 and OUT 1 to your oscillator's V/Oct input.</li>
+<li>Choose a scale with the encoder; the OLED shows the active scale and note.</li>
+<li>[NEXT STEP]</li>
+</ol>
+</section>
+
+<section id="calibration" style="margin-bottom: 48px">
+<h2 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Self-tuning and calibration</h2>
+<p style="margin: 0 0 16px; color: #c9c5bc">[Describe the tuning routine: what to patch, which button to hold, what the display shows.]</p>
+<div style="padding: 16px 20px; background: #1a1710; border: 1px solid #3d3420; border-radius: 6px; font-size: 15px; color: #e8dcc0"><strong style="color: #f2c46d">Note</strong> — [Warm-up time or other caveat before calibrating.]</div>
+</section>
+
+<section id="firmware" style="margin-bottom: 48px">
+<h2 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Firmware</h2>
+<p style="margin: 0 0 16px; color: #c9c5bc">Hold BOOT while connecting USB, then drag the .uf2 file onto the drive that appears. [CONFIRM FOR THIS MODULE]</p>
+<div style="border: 1px solid #262824; border-radius: 6px; overflow: hidden">
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; padding: 14px 18px; border-bottom: 1px solid #262824; align-items: baseline"><span style="font-family: 'JetBrains Mono', monospace; color: #f2c46d; flex: 0 0 90px">[v1.0.0]</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8d8a82; flex: 0 0 110px">[DATE]</span><span style="flex: 1 1 240px; color: #c9c5bc">[First release notes]</span></div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; padding: 14px 18px; border-bottom: 1px solid #262824; align-items: baseline"><span style="font-family: 'JetBrains Mono', monospace; color: #f2c46d; flex: 0 0 90px">[v0.9.0]</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8d8a82; flex: 0 0 110px">[DATE]</span><span style="flex: 1 1 240px; color: #c9c5bc">[Beta notes]</span></div>
+
+</div>
+</section>
+
+<section id="downloads">
+<h2 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Downloads</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px">
+
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 16px; background: #161815; border: 1px solid #2a2c27; border-radius: 6px; color: #e9e6df"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#d4ae5a" stroke-width="1.6" aria-hidden="true"><path d="M9 2v10M5 8l4 4 4-4M3 15h12"></path></svg><span style="font-weight: 500">Manual (PDF)</span></a>
+
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 16px; background: #161815; border: 1px solid #2a2c27; border-radius: 6px; color: #e9e6df"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#d4ae5a" stroke-width="1.6" aria-hidden="true"><path d="M9 2v10M5 8l4 4 4-4M3 15h12"></path></svg><span style="font-weight: 500">Firmware (.uf2)</span></a>
+
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 16px; background: #161815; border: 1px solid #2a2c27; border-radius: 6px; color: #e9e6df"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#d4ae5a" stroke-width="1.6" aria-hidden="true"><path d="M9 2v10M5 8l4 4 4-4M3 15h12"></path></svg><span style="font-weight: 500">Panel drawing</span></a>
+
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 16px; background: #161815; border: 1px solid #2a2c27; border-radius: 6px; color: #e9e6df"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#d4ae5a" stroke-width="1.6" aria-hidden="true"><path d="M9 2v10M5 8l4 4 4-4M3 15h12"></path></svg><span style="font-weight: 500">Build guide</span></a>
+
+</div>
+</section>
+</main>
+</div>
+</div>
+</body>
+</html>
